@@ -2,7 +2,7 @@
 
 Repositorio con mi CV actualizado, optimizado para procesos de seleccion internacionales y sistemas de seguimiento de candidatos (ATS).
 
-### [Direct Download: CV in English (PDF)](https://raw.githubusercontent.com/anibaldi0/CV_Anibal_Caeiro/main/CV_Anibal_Caeiro_English.pdf)
+### [Direct Download: CV in English (PDF)](https://nibalink.com/descargar-cv.pdf)
 
 ---
 
